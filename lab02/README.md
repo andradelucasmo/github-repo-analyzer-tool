@@ -4,6 +4,7 @@ A Python tool that fetches and analyzes the top 1000 most-starred Java repositor
 
 ## 📁 Project Structure
 
+```
 lab02/
 ├── .env # Environment variables (GitHub token)
 ├── requirements.txt # Python dependencies
@@ -12,7 +13,7 @@ lab02/
 │ └── services/
 │ └── github_repos.py # Main Python script
 └── README.md # This file
-
+```
 
 ## ⚙️ Prerequisites
 
